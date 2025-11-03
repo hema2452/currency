@@ -1,0 +1,65 @@
+.container{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   width:500px;
+   color:white;
+   padding: 30px;
+}
+
+.label-container{
+  display: flex;
+  flex-direction: column;  
+}
+
+
+.label-container input{
+   border:none;
+   outline:0;
+   font-size: 21px;
+   padding:10px;
+   box-shadow:0px 0px 10px black;
+   border-radius:5px;
+   margin-top:5px; 
+}
+
+.options-container{
+   font-size: 21px;  
+   
+}
+
+.select-container{
+   background-color: rgb(0, 81, 128);
+   color:white;
+   text-align: center;
+   text-transform: uppercase;
+   border:none;
+   border-radius: 5px; 
+   padding:10px;
+   cursor: pointer;
+   
+}
+
+button{
+   background-color: rgb(0, 81, 128);
+   color:white;
+   padding:10px;
+   text-transform: uppercase;  
+   cursor: pointer; 
+}
+
+.swap{
+   margin-top:-5px;
+   margin-bottom: -5px;
+   margin-left:250px;
+   border:none;
+   border-radius: 5px; 
+}
+
+.convert{
+   margin-left:200px;
+   margin-top:10px;
+   border:none;
+   border-radius: 5px; 
+
+}
